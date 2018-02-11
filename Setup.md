@@ -1,4 +1,4 @@
-# The setup can be a bit tricky but try to follow these steps
+# How to setup the website
 ## Setup database
 1) Go to /includes/main.php
 2) Change the values to your needs
